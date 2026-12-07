@@ -222,7 +222,10 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Project: raw and split data stay local (dataset terms + privacy)
+# MeAJOR dataset and local outputs (potentially sensitive)
 data/
-# Project: generated model files
 results/models/
+results/predictions/
+results/interpretation/
+
+results/interpret/
