@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MeAJOR dataset and local outputs (potentially sensitive)
+data/
+results/models/
+results/predictions/
+results/interpretation/
