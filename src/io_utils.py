@@ -12,6 +12,7 @@ def load_raw(path=config.RAW_CSV):
     missing = {config.TEXT_COL, config.LABEL_COL} - set(df.columns)
     if missing:
         raise ValueError(f"Missing columns {missing}; update src/config.py")
+    df = df.dropna(subset=[config.LABEL_COL]).copy()
     out = pd.DataFrame({"text": df[config.TEXT_COL].fillna("").astype(str)})
     # 1 = phishing, 0 = legitimate (matches the hand-off format)
     out["label"] = df[config.LABEL_COL].isin(config.PHISHING_VALUES).astype(int)

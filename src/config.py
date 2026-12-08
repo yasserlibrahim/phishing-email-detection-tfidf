@@ -11,8 +11,7 @@ TUNING_DIR = RESULTS_DIR / "tuning"
 INTERPRET_DIR = RESULTS_DIR / "interpret"
 
 # --- Column names in the raw file ----------------------------------------
-# Change these once we confirm MeAJOR's real column names.
-TEXT_COL = "text"
+TEXT_COL = "body"
 LABEL_COL = "label"
 SOURCE_COL = "source"     # set to None if the dataset has no source column
 
