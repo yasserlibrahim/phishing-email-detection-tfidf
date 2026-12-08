@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "scoring": "phishing-class F1",
+  "cv_folds": 5,
+  "grid": {
+    "model__max_depth": [
+      10,
+      30,
+      60
+    ],
+    "model__min_samples_leaf": [
+      2,
+      5,
+      10
+    ]
+  },
+  "best_params": {
+    "model__max_depth": 60,
+    "model__min_samples_leaf": 2
+  },
+  "best_cv_f1": 0.914094072513721,
+  "feature_settings": {
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "<class 'numpy.float64'>",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": 30000,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\[[a-zA-Z][a-zA-Z0-9_-]*\\]|\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "vocabulary_size": 30000,
+  "tree_depth": 60,
+  "tree_nodes": 4239,
+  "tree_leaves": 2120
+}

@@ -1,0 +1,37 @@
+{
+  "rows": 108684,
+  "raw_label_values": {
+    "0.0": 60650,
+    "1.0": 48034
+  },
+  "phishing_rows": 48034,
+  "phishing_share": 0.442,
+  "empty_texts": 1,
+  "text_length_words": {
+    "count": 108684.0,
+    "mean": 171.7,
+    "std": 164.9,
+    "min": 0.0,
+    "25%": 55.0,
+    "50%": 121.0,
+    "75%": 227.0,
+    "max": 1199.0
+  },
+  "exact_duplicate_rows": 5788,
+  "duplicate_groups_with_conflicting_labels": 9,
+  "related_groups": 101599,
+  "by_source": {
+    "trec5": {
+      "emails": 49583,
+      "phishing_share": 0.396
+    },
+    "trec6": {
+      "emails": 15005,
+      "phishing_share": 0.253
+    },
+    "trec7": {
+      "emails": 44096,
+      "phishing_share": 0.557
+    }
+  }
+}

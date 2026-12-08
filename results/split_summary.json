@@ -1,0 +1,15 @@
+{
+  "raw_rows": 108684,
+  "after_cleaning": 102886,
+  "train_rows": 82309,
+  "test_rows": 20577,
+  "train_phishing_share": 0.44,
+  "test_phishing_share": 0.44,
+  "fold_sizes": {
+    "0": 16463,
+    "1": 16461,
+    "2": 16461,
+    "3": 16463,
+    "4": 16461
+  }
+}
